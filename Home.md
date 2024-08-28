@@ -80,4 +80,4 @@ Contributions are welcome! If you have suggestions for improvements or additiona
 3. Is this calculator compatible with all browsers?
 * Yes, the calculator is designed to be compatible with all modern browsers. However, it is always recommended to test on different platforms.
 # License
-This project is licensed under the MIT License. See the LICENSE file for more details.
+This project is licensed under the MIT License. See the [LICENSE](https://github.com/Rahul2512002/Python-Calculator/blob/main/LICENSE) file for more details.
